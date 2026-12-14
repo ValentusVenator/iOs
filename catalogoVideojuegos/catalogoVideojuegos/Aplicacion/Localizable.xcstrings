@@ -1,0 +1,42 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "" : {
+
+    },
+    "Buscar" : {
+
+    },
+    "Género:" : {
+
+    },
+    "Made by %@" : {
+
+    },
+    "Mostrar" : {
+
+    },
+    "Plataforma:" : {
+
+    },
+    "Price: %lf" : {
+
+    },
+    "Puntuación:" : {
+
+    },
+    "Todas" : {
+
+    },
+    "Videojuegos" : {
+
+    },
+    "Videojuegos  %lld" : {
+
+    },
+    "Year of release: %lld" : {
+
+    }
+  },
+  "version" : "1.2"
+}
