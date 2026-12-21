@@ -1,0 +1,28 @@
+@ViewBuilder
+private var restablecerFiltrosView: some View {
+    Button {
+        restablecerFiltros()
+    } label: {
+        Label("Restablecer filtros", systemImage: "arrow.counterclockwise")
+    }
+    .buttonStyle(.bordered)
+}
+
+//Completado
+completadoView
+
+//Restablecer
+restablecerFiltrosView
+
+//Lista
+listaView
+
+private func restablecerFiltros() {
+    plataformaSeleccionada = nil
+    textoBusqueda = ""
+    generoSeleccionado = nil
+    favoritoSeleccionado = nil
+    completadoSeleccionado = nil
+    mostrarSoloFavoritos = false
+    tipoOrden = .titulo
+}
